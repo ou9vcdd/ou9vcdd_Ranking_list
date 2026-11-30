@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 19:00 | 2026-W49 | #5 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)<br><sub>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministi…</sub> | 57,369 | +1,958 | Go | [ou9vcdd/open-code-review](https://github.com/ou9vcdd/open-code-review) |
 | 2026-11-29 14:30 | 2026-W48 | #6 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthe…</sub> | 76,976 | +5,043 | Python | [ou9vcdd/last30days-skill](https://github.com/ou9vcdd/last30days-skill) |
 | 2026-11-25 14:00 | 2026-W48 | #6 [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)<br><sub>Chrome DevTools for coding agents</sub> | 59,251 | +1,258 | TypeScript | [ou9vcdd/chrome-devtools-mcp](https://github.com/ou9vcdd/chrome-devtools-mcp) |
 | 2026-11-24 21:10 | 2026-W48 | #4 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)<br><sub>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministi…</sub> | 55,936 | +3,015 | Go | [ou9vcdd/open-code-review](https://github.com/ou9vcdd/open-code-review) |
