@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 22:50 | 2026-W49 | #8 [obra/superpowers](https://github.com/obra/superpowers)<br><sub>An agentic skills framework & software development methodology that works.</sub> | 333,115 | +6,175 | Shell | [ou9vcdd/superpowers](https://github.com/ou9vcdd/superpowers) |
 | 2026-12-01 11:40 | 2026-W49 | #8 [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)<br><sub>Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars…</sub> | 9,251 | +1,300 | Python | [ou9vcdd/claude-trading-skills](https://github.com/ou9vcdd/claude-trading-skills) |
 | 2026-11-30 19:00 | 2026-W49 | #5 [alibaba/open-code-review](https://github.com/alibaba/open-code-review)<br><sub>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministi…</sub> | 57,369 | +1,958 | Go | [ou9vcdd/open-code-review](https://github.com/ou9vcdd/open-code-review) |
 | 2026-11-29 14:30 | 2026-W48 | #6 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthe…</sub> | 76,976 | +5,043 | Python | [ou9vcdd/last30days-skill](https://github.com/ou9vcdd/last30days-skill) |
