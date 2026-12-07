@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 18:30 | 2026-W50 | #4 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikT…</sub> | 81,662 | +4,233 | Python | [ou9vcdd/last30days-skill](https://github.com/ou9vcdd/last30days-skill) |
 | 2026-12-06 10:10 | 2026-W49 | #10 [yc-software/qm](https://github.com/yc-software/qm)<br><sub>Multiplayer agent harness for teams</sub> | 16,364 | +530 | TypeScript | [ou9vcdd/qm](https://github.com/ou9vcdd/qm) |
 | 2026-12-05 22:50 | 2026-W49 | #8 [obra/superpowers](https://github.com/obra/superpowers)<br><sub>An agentic skills framework & software development methodology that works.</sub> | 333,115 | +6,175 | Shell | [ou9vcdd/superpowers](https://github.com/ou9vcdd/superpowers) |
 | 2026-12-01 11:40 | 2026-W49 | #8 [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)<br><sub>Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars…</sub> | 9,251 | +1,300 | Python | [ou9vcdd/claude-trading-skills](https://github.com/ou9vcdd/claude-trading-skills) |
