@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 15:20 | 2026-W51 | #4 [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5…</sub> | 39,546 | +3,596 | JavaScript | [ou9vcdd/context-mode](https://github.com/ou9vcdd/context-mode) |
 | 2026-12-12 20:20 | 2026-W50 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)<br><sub>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs a…</sub> | 17,974 | +7,587 | Rust | [ou9vcdd/magnitude](https://github.com/ou9vcdd/magnitude) |
 | 2026-12-11 09:50 | 2026-W50 | #6 [Niko1221/Strata](https://github.com/Niko1221/Strata)<br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine…</sub> | 59,835 | +9,398 | C++ | [ou9vcdd/Strata](https://github.com/ou9vcdd/Strata) |
 | 2026-12-08 13:20 | 2026-W50 | #6 [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)<br><sub>A lightweight, cross-platform remote desktop software with support for Web Client access \| 一款支持 Web 客户端访问的轻量级…</sub> | 12,491 | +2,738 | C++ | [ou9vcdd/crossdesk](https://github.com/ou9vcdd/crossdesk) |
