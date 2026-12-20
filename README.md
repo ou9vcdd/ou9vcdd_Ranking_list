@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 09:30 | 2026-W51 | #8 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)<br><sub>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs a…</sub> | 22,961 | +4,755 | Rust | [ou9vcdd/magnitude](https://github.com/ou9vcdd/magnitude) |
 | 2026-12-19 16:00 | 2026-W51 | #7 [zed-industries/gpui](https://github.com/zed-industries/gpui)<br><sub>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</sub> | 7,837 | +2,593 | Rust | [ou9vcdd/gpui](https://github.com/ou9vcdd/gpui) |
 | 2026-12-17 12:00 | 2026-W51 | #2 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Autonomous Hacking Agent for Red Team</sub> | 18,146 | +7,756 | Python | [ou9vcdd/Decepticon](https://github.com/ou9vcdd/Decepticon) |
 | 2026-12-14 15:20 | 2026-W51 | #4 [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5…</sub> | 39,546 | +3,596 | JavaScript | [ou9vcdd/context-mode](https://github.com/ou9vcdd/context-mode) |
