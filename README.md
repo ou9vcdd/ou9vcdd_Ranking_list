@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 09:40 | 2026-W52 | #7 [Ray-lea/Argus](https://github.com/Ray-lea/Argus)<br><sub>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</sub> | 32,963 | +11,708 | Rust | [ou9vcdd/Argus](https://github.com/ou9vcdd/Argus) |
 | 2026-12-22 12:20 | 2026-W52 | #5 [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)<br><sub>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images…</sub> | 23,796 | +9,060 | TypeScript | [ou9vcdd/Hentai-Park](https://github.com/ou9vcdd/Hentai-Park) |
 | 2026-12-20 09:30 | 2026-W51 | #8 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)<br><sub>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs a…</sub> | 22,961 | +4,755 | Rust | [ou9vcdd/magnitude](https://github.com/ou9vcdd/magnitude) |
 | 2026-12-19 16:00 | 2026-W51 | #7 [zed-industries/gpui](https://github.com/zed-industries/gpui)<br><sub>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</sub> | 7,837 | +2,593 | Rust | [ou9vcdd/gpui](https://github.com/ou9vcdd/gpui) |
