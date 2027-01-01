@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 17:40 | 2026-W53 | #5 [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)<br><sub>Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili,…</sub> | 131,919 | +8,475 | Python | [ou9vcdd/Agent-Reach](https://github.com/ou9vcdd/Agent-Reach) |
 | 2026-12-31 11:20 | 2026-W53 | #10 [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)<br><sub>Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character…</sub> | 13,426 | +2,377 | TypeScript | [ou9vcdd/ai-pose-gallery-zh](https://github.com/ou9vcdd/ai-pose-gallery-zh) |
 | 2026-12-29 21:10 | 2026-W53 | #6 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)<br><sub>Cinematic launch films and motion design from code, directed by your coding agent.</sub> | 15,565 | +6,968 | TypeScript | [ou9vcdd/cinetic](https://github.com/ou9vcdd/cinetic) |
 | 2026-12-26 21:20 | 2026-W52 | #6 [NVIDIA/garak](https://github.com/NVIDIA/garak)<br><sub>the LLM vulnerability scanner</sub> | 13,304 | +2,675 | Python | [ou9vcdd/garak](https://github.com/ou9vcdd/garak) |
